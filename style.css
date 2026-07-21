@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    background-image: url('/Assets/task-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 1;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+body.dark-theme .overlay{
+    opacity: 1;
+}
+
+button{
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+nav,
+main{
+    position: relative;
+    z-index: 2;
+}
+
+nav{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    color: white;
+    background-color: #4a1d28;
+}
+
+body.dark-theme nav{
+    background-color: #1a1a1a;
+}
+
+.dark-theme {
+    background-color: #121212;
+    color: white;
+}
+
+.tasks{
+    width: 100%;
+    height: 60vh;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.task-card{
+    width: 400px;
+    height: 60%;
+    color: white;
+    background-color: rgba(217, 212, 212, 0.45);
+    border: 3px solid white;
+    border-radius: 20px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.dark-theme .task-card {
+    background-color: #1e1e1e;
+    color: white;
+    border: 1px solid #333;
+}
+
+.task-top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.desc{
+    padding: 10px;
+}
+
+.tag{
+    border: 2px solid white;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.task-btns{
+    display: flex;
+    justify-content: space-between;
+}
+
+.dark-theme .card-btn {
+    border-color: #555;
+    color: white;
+}
+
+.dark-theme .card-btn:hover {
+    background-color: #333;
+}
+
+.task-sections{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+section{
+    margin-bottom: 30px;
+}
+
+section h2{
+    margin-bottom: 15px;
+    color: white;
+}
+
+.completed-tasks{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.completed-tasks .task-card{
+    opacity: 1;
+}
+
+body.dark-theme .task-card{
+    background-color: #222;
+    border: 2px solid #444;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.form{
+    position: fixed;
+    inset: 0;
+    background-color: rgba(109, 41, 50, 0.65);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+form{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #C7B7A3;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+body.dark-theme form{
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.form-top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+input{
+    padding: 10px;
+    outline: none;
+    border-radius: 10px;
+    background-color: aliceblue;
+    border: 1px solid whitesmoke;
+}
+
+body.dark-theme input,
+body.dark-theme select{
+    background-color: #2a2a2a;
+    color: white;
+    border: 1px solid #444;
+}
+
+#create{
+    background-color: #6D2932;
+    color: white;
+}
+
+.dropdown{
+    position: relative;
+}
+
+.dropdown select{
+    width: 20%;
+    padding: 10px;
+    border-radius: 10px;
+    outline: none;
+}
+
+.card-btn{
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.card-btn:hover{
+    background-color: rgba(222, 217, 217, 0.46);
+}

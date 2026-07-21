@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <title>Task Manager</title>
+</head>
+<body>
+    
+    <div class="overlay"></div>
+
+    <main>
+
+        <nav>
+        <h1>Task Manager</h1>
+
+        <div>
+
+        <button id="theme">
+            <i class="ri-sun-line light"></i>
+            <i class="ri-moon-line dark"></i>
+        </button>
+        <button id="addTask-btn">
+            <i class="ri-add-line"></i>
+            Create Task
+        </button>
+
+        </div>
+
+        </nav>
+
+        <div class="task-sections">
+            <section>
+            <h2>Active Tasks</h2>
+            <div class="tasks"></div>
+            </section>
+
+            <section>
+            <h2>Completed Tasks</h2>
+            <div class="completed-tasks"></div>
+            </section>
+        </div>
+
+    <div class="form">
+            <form>
+                <div class="form-top">
+                <h2>Add Task</h2>
+                <button type="button" id="close">✖</button> 
+               </div>
+                <input type="text" placeholder="Task Name">
+                <input type="text" placeholder="Description">
+
+                <div class="dropdown">
+                    <select id="taskStatus">
+                        <option>All Tasks</option>
+                        <option>Important</option>
+                        <option>Pending</option>
+                    </select>
+                </div>
+
+                <button id="create">Add</button>
+            </form>
+    </div>
+
+    </main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
